@@ -1,0 +1,26 @@
+# Local tools, system files and temporary builds
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
+*.log
+*.tmp
+*.zip
+work/
+outputs/
+
+# Local credentials and hosting account/claim state
+.env
+.env.*
+.herenow/
+.netlify/
+.vercel/
+.wrangler/
+*host-state*
+*claim*
+*token*
+*credentials*
+*.pem
+*.key

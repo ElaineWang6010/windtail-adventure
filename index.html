@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf7ed">
+<title>蓝围巾历险记 · 风野游艺社</title>
+<link rel="stylesheet" href="./ui.css">
+</head>
+<body>
+<svg class="svg-bank" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="paw" viewBox="0 0 28 28"><g fill="currentColor"><ellipse cx="5" cy="12" rx="3.2" ry="4.2" transform="rotate(-25 5 12)"/><ellipse cx="11" cy="6.5" rx="3.1" ry="4.1" transform="rotate(-10 11 6.5)"/><ellipse cx="18.3" cy="6.9" rx="3.1" ry="4.1" transform="rotate(15 18.3 6.9)"/><ellipse cx="23.3" cy="13" rx="3" ry="4" transform="rotate(26 23.3 13)"/><path d="M5.8 21c0-2.1 2.2-3.6 3.4-5.6 2.5-4.2 6.3-5.1 9.3-.5 1.7 2.8 4.4 4.4 4.1 7-.4 3.7-4.1 4.1-7.7 2.8-2.2-.9-3.8-.7-5.3-.3C7.5 25 5.8 23.6 5.8 21Z"/></g></symbol>
+<symbol id="flower" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="12" cy="6" rx="3" ry="5"/><ellipse cx="12" cy="18" rx="3" ry="5"/><ellipse cx="12" cy="6" rx="3" ry="5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="6" rx="3" ry="5" transform="rotate(120 12 12)"/><ellipse cx="12" cy="6" rx="3" ry="5" transform="rotate(240 12 12)"/><ellipse cx="12" cy="6" rx="3" ry="5" transform="rotate(300 12 12)"/></g><circle cx="12" cy="12" r="3" fill="#efb853"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21.1 3 12.3C-3 5.8 6.3-.8 12 6.4 17.7-.8 27 5.8 21 12.3Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m7 4 13 8-13 8z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M4 17h16c-1.4-1.8-2.2-2.8-2.2-6a5.8 5.8 0 0 0-11.6 0c0 3.2-.8 4.2-2.2 6ZM10 20q2 2 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="4" r="1.5" fill="currentColor"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"/></symbol>
+<symbol id="audio" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zm12-1q4 4 0 8m2-11q6.5 7 0 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<div class="wrap">
+<header><a class="brand" href="#top"><span class="brand-icon"><svg><use href="#paw"/></svg></span>风野游艺社</a><nav><button id="sound" type="button" aria-pressed="true"><svg><use href="#audio"/></svg><span>音效：开</span></button><a href="#guide">玩法指南</a></nav></header>
+<main id="top">
+<section class="intro"><div><div class="eyebrow"><i></i> WINDTAIL ARCADE <b>/</b> NO. 001</div><h1>蓝围巾历险记<span>。</span></h1><p>跟着你家的小姑娘，收集雏菊，去远方敲响风铃。</p></div><div class="edition"><span>ADVENTURE SERIES</span><strong>短篇冒险 <i>✦</i> Vol. 01</strong></div></section>
+<div class="layout"><article class="console" id="console" aria-label="游戏区">
+<div class="scorebar"><div class="level-ref"><i></i><span id="levelRef">01 / 03</span><b aria-hidden="true">·</b><strong id="levelName"></strong></div><div class="metrics"><span title="剩余爱心"><svg class="heart"><use href="#heart"/></svg><b id="life">3</b></span><span title="本关收集的雏菊"><svg class="daisy"><use href="#flower"/></svg><b id="flowers">0</b></span><span class="score" title="本次冒险得分">得分 <b id="score">0000</b></span></div></div>
+<div class="stage" id="stage"><canvas id="game" width="960" height="540" tabindex="0" aria-label="小狗横版闯关游戏，方向键移动，空格跳跃，P 暂停"></canvas>
+<div id="cover"><div class="cover-copy"><span class="cap">WINDTAIL <span>✦</span> ADVENTURE</span><h2 id="coverTitle">向花野<br>出发！</h2><p id="coverDesc">小狗已经系好围巾，<br>就等你一起上路。</p><button class="primary" id="start"><svg><use href="#play"/></svg><span>开始冒险</span></button></div><div class="portrait"><img alt="照片中的小姑娘，戴着她的牛仔蓝围巾" src="./assets/postcard.jpg"><div class="stamp-index">WINDTAIL POST <strong>01</strong></div></div></div>
+<div id="dialog" class="hidden"><div class="dialog-box" role="dialog" aria-labelledby="dialogTitle"><span id="dialogKicker" class="eyebrow"></span><h2 id="dialogTitle"></h2><p id="dialogDesc"></p><div class="dialog-actions"><button id="dialogPrimary" class="primary"></button><button id="dialogOther" class="quiet"></button></div></div></div><div id="toast" role="status"></div></div>
+<div class="touchbar" aria-label="触屏操作"><div><button data-touch="left" aria-label="向左走">◀</button><button data-touch="right" aria-label="向右走">▶</button></div><button data-touch="jump">↑ 跳跃</button></div>
+<div class="console-base"><span class="play-status"><i id="statusLed"></i><span id="statusText">等待出发</span></span><div><button id="pauseBtn" disabled><svg><use href="#pause"/></svg><span>暂停</span></button><button id="fullscreen"><svg><use href="#expand"/></svg><span>全屏</span></button></div></div>
+</article>
+<aside><div class="side-head"><span class="eyebrow"><i></i> ROUTE LOG</span><h2>冒险路线</h2><span class="side-sub">任选一站，开始这段旅程。</span></div><div id="routes"></div><div class="record"><span>通关印记</span><strong id="clearCount">0 / 3</strong></div></aside></div>
+<section class="extras" id="guide"><div class="instructions"><div class="eyebrow"><i></i> FIELD GUIDE</div><h2>怎么陪她玩</h2><div class="keys"><div><kbd>←</kbd><kbd>→</kbd><span>或 A / D 移动</span></div><div><kbd>空格</kbd><span>按住跳更高</span></div><div><kbd>P</kbd><span>暂停</span></div></div><p>跳到栗子怪头上可以踩扁它，从下方顶花纹箱会有惊喜。路边小旗是检查点，抵达风铃就能过关。</p></div>
+<div class="animation-box"><div><div class="eyebrow"><i></i> MOTION STUDY</div><h2>小狗动作册</h2><div id="animButtons"><button class="active" data-anim="idle">待机</button><button data-anim="run">奔跑</button><button data-anim="jump">跳跃</button></div></div><canvas id="study" width="224" height="136" aria-label="主角动画预览"></canvas></div></section>
+</main><footer><span>风野游艺社 <b>✦</b> WINDTAIL ARCADE</span><span>一只小狗的冒险手记</span></footer></div>
+<script src="./assets/frames.js"></script><script src="./engine.js"></script><script src="./painter.js"></script><script src="./main.js"></script></body></html>
